@@ -1,0 +1,9 @@
+#resizableBox{
+    width: 200px;
+    height: 150px;
+    background-color: rgb(15, 104, 107);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
